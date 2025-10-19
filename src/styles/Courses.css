@@ -1,0 +1,46 @@
+.main-container {
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.title {
+  font-weight: 700;
+  color: #333;
+}
+
+.recipe-card {
+  border: none;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body h5 {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.btn-outline-success {
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #28a745;
+  color: #fff;
+}
